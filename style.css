@@ -1,3 +1,4 @@
+
 *{
 	margin: 0;
 	padding: 0;
@@ -11,6 +12,23 @@ body{
 	color: #333;
 }
 
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    line-height: 1.6;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+
+ (Workshop 2 Completed)
 header {
     background-color: #243b55;
     color: white;
@@ -22,6 +40,7 @@ header h1 {
     font-size: 36px;
     margin-bottom: 5px;
 }
+
 
 nav{
 	background-color: #141e30;
@@ -59,3 +78,114 @@ media-box{
 	size: 10px;
 
 }
+
+
+nav {
+    background-color: #141e30;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: limegreen;
+}
+
+
+main {
+    width: 70%;
+    float: left;
+    padding: 20px;
+}
+
+section {
+    background-color: mintcream;
+    padding: 25px;
+    margin: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px #ddd;
+}
+
+section h2 {
+    color: #243b55;
+    margin-bottom: 15px;
+}
+
+/* CourseCards */
+article {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+article h3 {
+    color: #243b55;
+    margin-bottom: 8px;
+}
+
+article p {
+    margin-bottom: 5px;
+}
+
+/* Lists */
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Quick Information */
+aside {
+    background-color: #e5edf5;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+/* Learning Media */
+video {
+    max-width: 100%;
+    margin: 10px 0;
+}
+
+audio {
+    margin: 10px 0;
+}
+
+/* Footer */
+footer {
+    background-color: #141e30;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 8px;
+    }
+
+    section {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+}
+ (Workshop 2 Completed)
